@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Nginx Practice</title>
+</head>
+<body>
+    <h1>Welcome to Nginx Practice</h1>
+    <ul>
+        <li><strong>Ansible Host:</strong> {{ ansible_host | default(ansible_default_ipv4.address) }}</li>
+        <li><strong>Inventory Name:</strong> {{ inventory_hostname }}</li>
+        <li><strong>Generated At:</strong> {{ ansible_date_time.date }} {{ ansible_date_time.time }} {{ ansible_date_time.tz }}</li>
+    </ul>
+</body>
+</html>
