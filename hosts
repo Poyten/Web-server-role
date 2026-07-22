@@ -1,0 +1,7 @@
+vmX ansible_host=<IP of your localhost>
+
+[webgroup:vars]
+var1=test
+
+[webgroup]
+vmX
